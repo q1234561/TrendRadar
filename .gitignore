@@ -1,0 +1,16 @@
+# 运行环境
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# 抓取产物：数据库与 HTML 报告不入库，只保留固定路径的 JSON
+output/html/
+output/index.html
+output/news/*.db
+output/rss/
+output/search/
+
+# 系统
+.DS_Store
+Thumbs.db
